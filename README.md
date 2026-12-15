@@ -1,3 +1,6 @@
+> [!WARNING]
+> This repository will be archived on December 15, 2026 and deleted on March 15, 2027.
+
 # SSP EKS Add-ons
 
 Welcome to the SSP EKS Add-ons repository.
